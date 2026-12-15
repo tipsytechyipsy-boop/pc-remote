@@ -1,0 +1,27 @@
+{
+  "token": "CHANGE_ME",
+  "port": 8765,
+  "shutdown_delay_seconds": 30,
+  "max_upload_gb": 8,
+  "storage": {
+    "Phone Uploads": "~\\Documents\\PC Remote Uploads",
+    "Downloads": "~\\Downloads",
+    "Desktop": "~\\Desktop",
+    "Pictures": "~\\Pictures"
+  },
+  "default_upload_folder": "Phone Uploads",
+  "create_missing_folders": true,
+  "esp32_wake_url": "",
+  "claude": {
+    "project_folder": "~",
+    "session_name": "Phone"
+  },
+  "apps": {
+    "Chrome": "chrome",
+    "VS Code": "code",
+    "Spotify": "spotify:",
+    "File Explorer": "explorer",
+    "Sunshine (start streaming)": "C:\\Program Files\\Sunshine\\sunshine.exe",
+    "Task Manager": "taskmgr"
+  }
+}

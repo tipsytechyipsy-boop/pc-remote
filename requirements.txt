@@ -1,0 +1,6 @@
+flask
+psutil
+pillow
+waitress
+send2trash
+qrcode
