@@ -59,11 +59,39 @@ The setup does everything for you and asks a few yes/no questions. Press **Enter
 | Show a **QR code** | Scan it with your phone in Step 3 |
 
 ### Step 3: Set up your phone
-1. Install **Tailscale** from the App Store or Play Store. Sign in with the **same account** and switch it **on**.
-2. Scan the **QR code** with your camera to open the app. (If the app ever asks to connect, tap **Scan QR code** inside it and point at `setup-qr.png`.)
-3. Install the app:
-   - **iPhone:** open it in **Safari**, tap **Share**, then **Add to Home Screen**.
-   - **Android:** tap **Install app** in PC Remote (or Chrome menu, then **Install app**).
+Keep your PC on, with `setup-qr.png` open on the screen. Then follow the guide for your phone.
+
+<details open>
+<summary><b>iPhone / iPad</b></summary>
+
+1. **Install Tailscale.** Get **Tailscale** from the App Store. Sign in with the **same account** you used on the PC, tap **Connect**, and allow the VPN when asked. Leave it switched **on**.
+2. **Open PC Remote.** Open the **Camera** app, point it at `setup-qr.png`, and tap the yellow link. If it opens in another browser, copy the link and paste it into **Safari**. Adding to the Home Screen only works from Safari.
+3. **Add it to the Home Screen.** In Safari, tap the **Share** button (the square with an arrow pointing up). Scroll down, tap **Add to Home Screen**, make sure **Open as Web App** is on, then tap **Add**.
+4. **Connect the app.** Open **PC Remote** from your Home Screen. The Home Screen app keeps its own storage, separate from Safari, so the first time it opens on the welcome screen. Tap **Scan QR code**, then **Allow** the camera, and point it at `setup-qr.png`. You'll see a green tick and the app connects.
+5. **Done.** The status at the top should say **Online**. You won't need to scan again.
+
+**Tips**
+- If the scanner says the camera isn't available, make sure you opened the `https://….ts.net` address (Tailscale), not a `http://192.168…` one.
+- If it shows **Offline**, check that the Tailscale VPN is on (there's a VPN icon in the status bar) and the PC is awake.
+</details>
+
+<details open>
+<summary><b>Android</b></summary>
+
+1. **Install Tailscale.** Get **Tailscale** from the Play Store. Sign in with the **same account** you used on the PC, tap **Connect**, and allow the VPN when asked. Leave it switched **on**.
+2. **Open PC Remote.** Open your **Camera** app (or Google Lens) and point it at `setup-qr.png`, then tap the link. It opens in **Chrome**, already connected.
+3. **Install the app.** Tap **Install app** in PC Remote (under Home > Connection settings, or on the welcome screen), or open Chrome's **menu (⋮)** and tap **Install app** (sometimes called **Add to Home screen**). Then tap **Install**.
+4. **Open it from your app drawer or Home screen.** It opens full-screen with its own icon and splash screen. If it asks you to connect, tap **Scan QR code**, then **Allow** the camera, and scan `setup-qr.png`.
+5. **Done.** The status at the top should say **Online**.
+
+**Android extras**
+- **Send files to your PC:** in Gallery, Files or any app, tap **Share**, then **PC Remote**. The files upload to your PC's **Phone Uploads** folder.
+- **Shortcuts:** long-press the PC Remote icon to jump straight to **Files** or **Control**.
+
+**Tips**
+- If **Install app** doesn't appear, make sure you're in **Chrome** on the `https://….ts.net` address.
+- If it shows **Offline**, check that Tailscale is connected (there's a key icon in the status bar) and the PC is awake.
+</details>
 
 ### Step 4: Streaming (optional)
 1. Install **Moonlight** on your phone.
