@@ -1,0 +1,5 @@
+config.json
+SETUP-LINK.txt
+setup-qr.png
+__pycache__/
+*.pyc
